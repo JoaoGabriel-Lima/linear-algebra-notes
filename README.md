@@ -9,3 +9,4 @@ Each folder covers one topic. Exercises have a short problem statement followed 
 | Topic | Exercises | Notebook |
 | --- | --- | --- |
 | [Vector Spaces and Linear Maps](01-vector-spaces-and-linear-maps) | Linearity of a smoothing operator, an affine cipher over F₂, minimal dependent subsets | — |
+| [Orthogonality](02-orthogonality) | Orthogonal bases, C(A) ⟂ N(Aᵀ), length-preserving matrices | — |
